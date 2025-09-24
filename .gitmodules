@@ -1,0 +1,3 @@
+[submodule "vendor/lodash"]
+	path = vendor/lodash
+	url = https://github.com/lodash/lodash.git
