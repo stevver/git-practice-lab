@@ -15,3 +15,4 @@ if __name__ == "__main__":
     print("2^3 =", power(2, 3))
     print("sqrt(16) =", square_root(16))
     print("5! =", factorial(5))
+Kiire parandus
